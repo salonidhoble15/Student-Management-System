@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <style>
+        body {
+            background: white;
+        }
+        header {
+            background: rgb(96, 96, 114);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background: #4b3d52;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        input[type="submit"],
+        input[type="reset"] {
+            width: 48%;
+            margin-top: 20px;
+            cursor: pointer;
+            background: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px;
+        }
+        .buttons {
+            display: flex;
+            justify-content: space-between;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Student Management System</h1>
+        <h2>Student Registration Portal</h2>
+    </header>
+    <nav>
+        <a href>Home</a>
+        <a href>Students</a>
+        <a href>Courses</a>
+        <a href>Contact</a>
+    </nav>
+    <article>
+        <h2>Student Registration Form</h2>
+        <form>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email"
+                   placeholder="example@gmail.com">
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password">
+
+            <label for="mobile">Mobile Number</label>
+            <input type="tel" id="mobile" name="mobile"
+                   pattern="[0-9]{10}"
+                   placeholder="10-digit mobile number">
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob">
+
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age"
+                   min="16" max="35">
+
+            <label for="course">Course</label>
+            <select id="course" name="course">
+                <option value="">--Select Course--</option>
+                <option>BCA</option>
+                <option>BSc</option>
+                <option>BTech</option>
+                <option>MCA</option>
+                <option>MBA</option>
+            </select>
+
+            <label for="website">Website</label>
+            <input type="url" id="website" name="website"
+                   placeholder="https://example.com">
+
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="4"
+                      placeholder="Enter address"></textarea>
+
+            <div class="buttons">
+                <input type="submit" value="Register">
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+    </article>
+    <footer>
+        <p>&copy; 2026 Student Management System. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
